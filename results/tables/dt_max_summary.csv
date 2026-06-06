@@ -1,0 +1,4 @@
+method,dt_max_stable,explicit_diffusion_limit,relative_to_euler
+euler,1.5,1.5625,1.0
+rk4,2.0,1.5625,1.3333333333333333
+imex,8.0,1.5625,5.333333333333333

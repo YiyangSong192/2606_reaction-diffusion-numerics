@@ -1,0 +1,4 @@
+method,fitted_slope,used_dt_values,num_points,note
+euler,2.394378905668613,0.25;0.5;1.0;1.5,4,"Empirical stable-point fit; affected by spatial, reference, nonlinear, and stability errors."
+rk4,5.169029557354087,0.25;0.5;1.0;1.5;2.0,5,"Empirical stable-point fit; affected by spatial, reference, nonlinear, and stability errors."
+imex,0.9316127574681742,0.25;0.5;1.0;1.5;2.0,5,"Empirical stable-point fit; affected by spatial, reference, nonlinear, and stability errors."

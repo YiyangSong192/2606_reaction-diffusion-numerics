@@ -1,0 +1,5 @@
+criterion,threshold_or_condition,code_location,note
+NaN or Inf in u or v,not all values are finite,src/solvers.py: simulate,Core early-stop criterion.
+Absolute concentration too large,"max(abs(u), abs(v)) > 10.0",src/config.py and src/solvers.py,Core early-stop criterion.
+Clearly unphysical final concentration,"u or v below -0.2, or above 2.0",src/metrics.py: is_unphysical,Post-run classification used by experiments.
+Calculation ended early,steps_completed < steps_requested,src/solvers.py diagnostics,Prevents a failed short run from being treated as efficient.

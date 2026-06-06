@@ -1,0 +1,2 @@
+grid_size,T,dt_ref_coarse,dt_ref_fine,RMSE_between_refs,max_abs_diff,note
+64x64,500.0,0.125,0.0625,3.755990739708918e-10,2.0407804057764878e-09,Numerical sensitivity check; not an analytic truth test.

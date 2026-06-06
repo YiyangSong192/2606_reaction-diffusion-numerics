@@ -1,0 +1,4 @@
+tolerance,best_method,dt,rmse_v,elapsed,steps_completed,note
+0.01,euler,1.0,0.003250093365396812,0.06787049997365102,500,Fastest stable candidate in the tested set.
+0.005,euler,1.0,0.003250093365396812,0.06787049997365102,500,Fastest stable candidate in the tested set.
+0.001,rk4,2.0,7.083166398343718e-05,0.13389540003845468,250,Fastest stable candidate in the tested set.

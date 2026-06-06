@@ -1,0 +1,2 @@
+Python version,NumPy version,CPU information,OS information,whether GPU is used,note
+"3.13.12 | packaged by Anaconda, Inc. | (main, Feb 24 2026, 16:05:56) [MSC v.1942 64 bit (AMD64)]",2.4.6,"Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",Windows-11-10.0.26200-SP0,No,NumPy CPU arrays only; runtimes are relative comparisons on this machine.

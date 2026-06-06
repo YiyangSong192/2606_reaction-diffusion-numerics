@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+*.log
+*.tmp
+*.bak
+
+.DS_Store
+Thumbs.db
+
+# Keep the small report-facing figures and CSV files under results/.

@@ -1,0 +1,7 @@
+grid_size,dx,T,method,dt,reference_method,reference_dt,unstable,rmse_v,elapsed,note
+64x64,1.0,200.0,euler,1.0,rk4,0.25,False,0.0016273424656617424,0.0264154999749735,Grid-size sensitivity with dx fixed; not a grid-refinement convergence test.
+64x64,1.0,200.0,rk4,1.0,rk4,0.25,False,1.4338195239639296e-06,0.11979810002958402,Grid-size sensitivity with dx fixed; not a grid-refinement convergence test.
+64x64,1.0,200.0,imex,1.0,rk4,0.25,False,0.00883301017390138,0.07506790000479668,Grid-size sensitivity with dx fixed; not a grid-refinement convergence test.
+128x128,1.0,200.0,euler,1.0,rk4,0.25,False,0.0009451616531907191,0.04890599998179823,Grid-size sensitivity with dx fixed; not a grid-refinement convergence test.
+128x128,1.0,200.0,rk4,1.0,rk4,0.25,False,7.12599318448261e-07,0.3589481000090018,Grid-size sensitivity with dx fixed; not a grid-refinement convergence test.
+128x128,1.0,200.0,imex,1.0,rk4,0.25,False,0.004827678177451443,0.28890749998390675,Grid-size sensitivity with dx fixed; not a grid-refinement convergence test.
